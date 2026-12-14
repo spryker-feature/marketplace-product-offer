@@ -9,12 +9,12 @@
         "php": ">=8.2",
         "spryker-shop/merchant-product-offer-widget": "^2.10.0",
         "spryker-shop/product-offer-widget": "^1.1.0",
-        "spryker/merchant-product-offer": "^1.12.0",
+        "spryker/merchant-product-offer": "^1.13.0",
         "spryker/merchant-product-offer-data-import": "^2.1.0",
         "spryker/merchant-product-offer-gui": "^2.1.0",
-        "spryker/merchant-product-offer-search": "^1.9.0",
-        "spryker/merchant-product-offer-storage": "^2.6.0",
-        "spryker/product": "^6.57.0",
+        "spryker/merchant-product-offer-search": "^1.10.0",
+        "spryker/merchant-product-offer-storage": "^2.7.0",
+        "spryker/product": "^6.58.0",
         "spryker/product-offer": "^1.18.0",
         "spryker/product-offer-gui": "^2.3.0",
         "spryker/product-offer-storage": "^1.12.0",
@@ -24,7 +24,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
